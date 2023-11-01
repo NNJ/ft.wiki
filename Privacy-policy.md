@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Last updated: _10/31/2023_
 
 ## Data Collection:
